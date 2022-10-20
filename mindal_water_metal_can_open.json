@@ -1,0 +1,61 @@
+{
+	"credit": "discord Woowz11#2845",
+	"textures": {
+		"0": "mindal_water_metal_can",
+		"particle": "mindal_water_metal_can"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 7],
+			"to": [10, 10, 11],
+			"faces": {
+				"north": {"uv": [0, 4, 4, 14], "texture": "#0"},
+				"east": {"uv": [12, 4, 16, 14], "texture": "#0"},
+				"south": {"uv": [8, 4, 12, 14], "texture": "#0"},
+				"west": {"uv": [4, 4, 8, 14], "texture": "#0"},
+				"up": {"uv": [4, 0, 8, 4], "texture": "#0"},
+				"down": {"uv": [12, 0, 16, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 10.7, 8.3],
+			"to": [8, 10.7, 10.3],
+			"rotation": {"angle": -45, "axis": "x", "origin": [7.5, 10, 9]},
+			"faces": {
+				"up": {"uv": [8, 1, 9, 3], "texture": "#0"},
+				"down": {"uv": [8, 1, 9, 3], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [55.5, 0, 0],
+			"translation": [0, 0.75, 1],
+			"scale": [0.51758, 0.51758, 0.51758]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [55.5, 0, 0],
+			"translation": [0, 0.75, 1],
+			"scale": [0.51758, 0.51758, 0.51758]
+		},
+		"firstperson_righthand": {
+			"rotation": [-9.08, -28.19, -4.31],
+			"translation": [0.75, 2, 0],
+			"scale": [0.61, 0.61, 0.61]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-9.08, -28.19, -4.31],
+			"translation": [0.75, 2, 0],
+			"scale": [0.61, 0.61, 0.61]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.64, 0.64, 0.64]
+		},
+		"gui": {
+			"rotation": [-4.81, -53.64, -43.56],
+			"translation": [4, 4.25, 0],
+			"scale": [1.79, 1.79, 1.79]
+		}
+	}
+}

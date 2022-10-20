@@ -1,0 +1,71 @@
+{
+	"credit": "discord Woowz11#2845",
+	"textures": {
+		"0": "mindal_water",
+		"particle": "mindal_water"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 6],
+			"to": [10, 8, 10],
+			"faces": {
+				"north": {"uv": [0, 0, 4, 8], "texture": "#0"},
+				"east": {"uv": [4, 0, 8, 8], "texture": "#0"},
+				"south": {"uv": [0, 8, 4, 16], "texture": "#0"},
+				"west": {"uv": [8, 0, 12, 8], "texture": "#0"},
+				"up": {"uv": [8, 12, 4, 8], "texture": "#0"},
+				"down": {"uv": [12, 8, 8, 12], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6.5, 8, 6.5],
+			"to": [9.5, 10, 9.5],
+			"faces": {
+				"north": {"uv": [4, 12, 7, 14], "texture": "#0"},
+				"east": {"uv": [12, 6, 15, 8], "texture": "#0"},
+				"south": {"uv": [7, 12, 10, 14], "texture": "#0"},
+				"west": {"uv": [12, 8, 15, 10], "texture": "#0"},
+				"up": {"uv": [15, 3, 12, 0], "texture": "#0"},
+				"down": {"uv": [15, 3, 12, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 10, 7.5],
+			"to": [8.5, 12, 8.5],
+			"faces": {
+				"north": {"uv": [10, 12, 11, 14], "texture": "#0"},
+				"east": {"uv": [12, 10, 13, 12], "texture": "#0"},
+				"south": {"uv": [11, 12, 12, 14], "texture": "#0"},
+				"west": {"uv": [12, 12, 13, 14], "texture": "#0"},
+				"up": {"uv": [14, 11, 13, 10], "texture": "#0"},
+				"down": {"uv": [14, 11, 13, 12], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 1.25, 1],
+			"scale": [0.67, 0.67, 0.67]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 1.25, 1],
+			"scale": [0.67, 0.67, 0.67]
+		},
+		"firstperson_righthand": {
+			"translation": [1.75, 0, -2.5]
+		},
+		"firstperson_lefthand": {
+			"translation": [1.75, 0, -2.5]
+		},
+		"ground": {
+			"rotation": [90, 0, 0],
+			"translation": [-0.5, -2, 1.75],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"gui": {
+			"rotation": [-6.5, 0, -28],
+			"translation": [1, 2.75, 0],
+			"scale": [1.26172, 1.26172, 1.26172]
+		}
+	}
+}
